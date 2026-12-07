@@ -1,0 +1,1 @@
+print("Hello, World!\nMy name is Manoj.\nI am a Java Developer.\nI am learning Python for AI Engineering.\nMy goal is to become an AI Engineer.")
